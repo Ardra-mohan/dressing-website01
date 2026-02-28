@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Fashion</title>
+    <meta name="description" content="Timeless fashion for modern elegance. Explore our premium collection.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">LUXE</div>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-icons">
+                <!-- Decorative Search Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                    class="search-icon" id="search-icon-btn">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+
+                <!-- Hamburger menu for mobile -->
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="mobile-menu">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay Modal -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-close" id="search-close">&times;</div>
+        <div class="search-overlay-content">
+            <h2 class="slide-up">Discover Elegance</h2>
+
+            <!-- Contextual Text Search -->
+            <div class="search-bar slide-up-delay-1">
+                <input type="text" placeholder="Search by color, fabric, or style...">
+                <button type="button" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="search-divider slide-up-delay-2">
+                <span>OR FIND SIMILAR ITEMS</span>
+            </div>
+
+            <!-- Visual Upload Search -->
+            <div class="image-upload-section slide-up-delay-3">
+                <input type="file" id="image-upload-input" accept="image/png, image/jpeg, image/webp"
+                    class="hidden-input">
+                <label for="image-upload-input" class="visual-search-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                    </svg>
+                    Upload photo for visual search
+                </label>
+                <p class="upload-hint">Supported formats: JPG, PNG, WEBP</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="images/main.jpeg" alt="Hero Image">
+        </div>
+        <div class="hero-content fade-in">
+            <h1>Elevate Your Style</h1>
+            <p>Timeless fashion for modern elegance.</p>
+            <a href="#collections" class="btn-primary">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- Featured Collection (New Arrivals) -->
+    <section id="collections" class="featured-collection section-padding">
+        <div class="section-header fade-in">
+            <h2 class="translucent-box">New Arrivals</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="product-grid-4 fade-in">
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/pic1.jpeg" alt="Product 1 Image" class="image-placeholder aspect-ratio-3-4">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Short Frocks</h3>
+                    <p class="product-price">$350</p>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/pic2.jpeg" alt="Product 2 Image" class="image-placeholder aspect-ratio-3-4">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Tailored Linen Blazer</h3>
+                    <p class="product-price">$420</p>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/pic3.png" alt="Product 3 Image" class="image-placeholder aspect-ratio-3-4">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Pleated Maxi Skirt</h3>
+                    <p class="product-price">$280</p>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/pic4.png" alt="Product 4 Image" class="image-placeholder aspect-ratio-3-4">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Cashmere Knit Sweater</h3>
+                    <p class="product-price">$510</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Editorial Banner Section -->
+    <section class="editorial-banner">
+        <div class="banner-split">
+            <div class="banner-text fade-in">
+                <h2>Spring Collection – 30% Off</h2>
+                <p>Embrace the season with our curated selection of breathable fabrics and effortless silhouettes.
+                    Discover modern romanticism crafted for everyday elegance.</p>
+                <a href="#shop" class="btn-primary">Discover Now</a>
+            </div>
+            <div class="banner-image">
+                <img src="images/sub.png" alt="Editorial Model Image" class="image-placeholder banner-image-placeholder"
+                    style="object-fit: cover; width: 100%;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid Section -->
+    <section id="shop" class="product-selection section-padding">
+        <div class="section-header fade-in">
+            <h2>Curated Selection</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="product-grid-3 fade-in">
+            <!-- Grid Item 1 -->
+            <div class="product-card flip-card">
+                <div class="product-image">
+                    <div class="flipper">
+                        <div class="front">
+                            <img src="images/picc1.png" alt="Curated Product 1"
+                                class="image-placeholder aspect-ratio-3-4">
+                        </div>
+                        <div class="back">
+                            <div class="back-content">
+                                <h4>Material</h4>
+                                <p>Ribbed Cotton Knit</p>
+                                <h4>Colors</h4>
+                                <p>Stone, Ivory</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ribbed Knit Midi</h3>
+                    <p class="product-price">$210</p>
+                </div>
+            </div>
+
+            <!-- Grid Item 2 -->
+            <div class="product-card flip-card">
+                <div class="product-image">
+                    <div class="flipper">
+                        <div class="front">
+                            <img src="images/picc2.jpeg" alt="Curated Product 2"
+                                class="image-placeholder aspect-ratio-3-4">
+                        </div>
+                        <div class="back">
+                            <div class="back-content">
+                                <h4>Material</h4>
+                                <p>100% Structured Wool</p>
+                                <h4>Colors</h4>
+                                <p>Camel, Charcoal</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Structured Wool Coat</h3>
+                    <p class="product-price">$890</p>
+                </div>
+            </div>
+
+            <!-- Grid Item 3 -->
+            <div class="product-card flip-card">
+                <div class="product-image">
+                    <div class="flipper">
+                        <div class="front">
+                            <img src="images/picc3.png" alt="Curated Product 3"
+                                class="image-placeholder aspect-ratio-3-4">
+                        </div>
+                        <div class="back">
+                            <div class="back-content">
+                                <h4>Material</h4>
+                                <p>Luxury Silk Satin</p>
+                                <h4>Colors</h4>
+                                <p>Midnight, Emerald</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Satin Evening Blouse</h3>
+                    <p class="product-price">$195</p>
+                </div>
+            </div>
+
+            <!-- Grid Item 4 -->
+            <div class="product-card flip-card">
+                <div class="product-image">
+                    <div class="flipper">
+                        <div class="front">
+                            <img src="images/picc4.png" alt="Curated Product 4"
+                                class="image-placeholder aspect-ratio-3-4">
+                        </div>
+                        <div class="back">
+                            <div class="back-content">
+                                <h4>Material</h4>
+                                <p>Breathable Linen Blend</p>
+                                <h4>Colors</h4>
+                                <p>Sand, Olive</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Wide-Leg Trousers</h3>
+                    <p class="product-price">$310</p>
+                </div>
+            </div>
+
+            <!-- Grid Item 5 -->
+            <div class="product-card flip-card">
+                <div class="product-image">
+                    <div class="flipper">
+                        <div class="front">
+                            <img src="images/picc5.png" alt="Curated Product 5"
+                                class="image-placeholder aspect-ratio-3-4">
+                        </div>
+                        <div class="back">
+                            <div class="back-content">
+                                <h4>Material</h4>
+                                <p>Crepe de Chine</p>
+                                <h4>Colors</h4>
+                                <p>Blush, Navy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Asymmetric Draped Dress</h3>
+                    <p class="product-price">$450</p>
+                </div>
+            </div>
+
+            <!-- Grid Item 6 -->
+            <div class="product-card flip-card">
+                <div class="product-image">
+                    <div class="flipper">
+                        <div class="front">
+                            <img src="images/picc6.jpeg" alt="Curated Product 6"
+                                class="image-placeholder aspect-ratio-3-4">
+                        </div>
+                        <div class="back">
+                            <div class="back-content">
+                                <h4>Material</h4>
+                                <p>Full Grain Leather</p>
+                                <h4>Colors</h4>
+                                <p>Tan, Black</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Minimalist Leather Tote</h3>
+                    <p class="product-price">$580</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section id="about" class="brand-story section-padding">
+        <div class="story-content fade-in">
+            <h2>Our Philosophy</h2>
+            <p>A celebration of refined silhouettes, timeless fabrics, and effortless elegance.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>LUXE</h2>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">Our Story</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-contact-info">
+                <p>Call Us: <a href="tel:+919876543201">+91 9876543201</a></p>
+                <p>Instagram: <a href="https://instagram.com/luxefashion" target="_blank">@luxefashion</a></p>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Pinterest">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 LUXE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
